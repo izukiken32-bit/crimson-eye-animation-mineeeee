@@ -1,29 +1,20 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#050505">
-  <meta name="description" content="Crimson Eye: a full animated eye with a red iris, lashes and restrained signal distortion.">
-  <title>CRIMSON EYE // SIGNAL LOST</title>
-  <link rel="stylesheet" href="style.css?v=6">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050505"><meta name="description" content="ASTRA 6.3 // ASCII ocular interface">
+<title>ASTRA 6.3 // OCULAR SYSTEM</title><link rel="stylesheet" href="style.css?v=63">
 </head>
 <body>
-  <main id="stage" aria-label="Interactive animated full crimson eye">
-    <canvas id="eye" aria-hidden="true"></canvas>
-    <canvas id="glitch" aria-hidden="true"></canvas>
-    <div class="chromatic" aria-hidden="true"></div>
-    <div class="scanlines" aria-hidden="true"></div>
-    <div class="grain" aria-hidden="true"></div>
-    <div class="vignette" aria-hidden="true"></div>
-    <div id="tear" aria-hidden="true"></div>
-    <header class="hud"><span>VISUAL FEED <b>/// 09</b></span><span>SUBJECT: UNKNOWN</span><span>SIGNAL: UNSTABLE</span></header>
-    <div class="controls">
-      <span class="hint">TOUCH OR MOVE TO OBSERVE</span>
-      <button id="fullscreen" type="button" aria-label="Enter fullscreen">⛶ <span>FULLSCREEN</span></button>
-    </div>
-    <div class="corner-mark" aria-hidden="true">C.E. / 001</div>
-  </main>
-  <script src="script.js?v=6" defer></script>
-</body>
-</html>
+<main class="terminal" id="terminal">
+<header class="top"><div class="brand"><span class="mark">◉</span><span>ASTRA <b>6.3</b></span></div><div class="status"><i></i> CORE ONLINE <span>·</span> VISUAL FEED 01</div></header>
+<section class="screen">
+<div class="scan"></div><div class="eyebrow">[ OCULAR RECOGNITION INTERFACE ]</div>
+<pre id="eye" aria-label="Animated ASCII eye" role="img"></pre>
+<div class="readout"><span id="state">OBSERVING</span><span id="coords">X: 000 / Y: 000</span></div>
+<div class="prompt"><span>&gt;</span> <span id="message">SUBJECT DETECTED. TRACKING...</span><b class="cursor">_</b></div>
+</section>
+<footer class="bottom"><span>ASTRA SYSTEMS <b>© 2063</b></span><span class="controls"><button id="glitch" type="button">[ GLITCH ]</button><button id="blink" type="button">[ BLINK ]</button><button id="full" type="button">[ FULLSCREEN ]</button></span></footer>
+<div class="corner c1">A-63 / EYE</div><div class="corner c2">SIGNAL: ENCRYPTED</div>
+</main><script src="script.js?v=63" defer></script>
+</body></html>
